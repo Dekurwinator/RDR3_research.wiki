@@ -1,5 +1,5 @@
   <UNK_MEMBER_0xBBE9E016> <- its contains all static collision names from rpf with boundaries
-	<UNK_MEMBER_0x16CB4432> 
+    <UNK_MEMBER_0x16CB4432> 
       <Item>
         <UNK_MEMBER_0xA6CEB34F value="3556691822"/> its static collision name in dec
         <UNK_MEMBER_0x245D6D2B value="-2691.40800000"/> ? bbmin for x
@@ -10,12 +10,12 @@
         <UNK_MEMBER_0x9BD70944 value="141.55860000"/> ? bbmax for z
         <assetType value="0"/>
       </Item>
-	</UNK_MEMBER_0x16CB4432>
+    </UNK_MEMBER_0x16CB4432>
   </UNK_MEMBER_0xBBE9E016>
 
   <UNK_MEMBER_0xBFBF83D9> <- contains all imaps (names in dec) from rpf with boundaries
     <UNK_MEMBER_0x16CB4432>
-      <Item>
+           <Item>
 		<UNK_MEMBER_0x97CFED26 value="3255237888"/> - its imap name in dec
 		<UNK_MEMBER_0xADF2C538 value="1396298055"/> - its parent imap in dec
 		<UNK_MEMBER_0x4954ED3C value="-4355.61600000"/> - imap streamingExtentsMin for X
@@ -37,6 +37,7 @@
 			<flags value="0"/>
 			<UNK_MEMBER_0x26EA1379>``name`` , ``owner`` , ``exportedBy`` , ``time``</UNK_MEMBER_0x26EA1379>
 		</UNK_MEMBER_0xFC2C997B>
+          </Item>
   </UNK_MEMBER_0xBFBF83D9>
   
 
